@@ -1,0 +1,45 @@
+name: media_kit_ios_audio_session_example
+description: "Demonstrates the iosManageAudioSession option for package:media_kit."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  media_kit: ^1.2.6
+  media_kit_video: ^2.0.1
+  media_kit_libs_ios_video: ^1.1.4
+
+  just_audio: ^0.9.42
+  audio_session: ^0.1.21
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+dependency_overrides:
+  media_kit:
+    git:
+      url: https://github.com/IgorKhramtsov/media-kit.git
+      ref: main
+      path: media_kit
+  media_kit_video:
+    git:
+      url: https://github.com/IgorKhramtsov/media-kit.git
+      ref: main
+      path: media_kit_video
+  media_kit_libs_ios_video:
+    git:
+      url: https://github.com/IgorKhramtsov/media-kit.git
+      ref: main
+      path: libs/ios/media_kit_libs_ios_video
+
+flutter:
+  uses-material-design: true
